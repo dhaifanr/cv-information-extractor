@@ -60,4 +60,4 @@ cv-information-extractor/
 > 📸 Upload file `screenshots/02-hasil-pengujian.png` setelah melakukan pengujian
 
 ## Dibuat Oleh
-Capstone Project — IBM Bob AI Agent Development
+Capstone Project — Dhaifan Ramadhani Juliawan
