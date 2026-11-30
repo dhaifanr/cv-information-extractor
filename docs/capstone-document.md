@@ -253,7 +253,4 @@ Memperkuat kemampuan deteksi bahasa agar agent dapat memproses CV dalam Bahasa I
 
 | Platform | Link | Keterangan |
 |----------|------|------------|
-| IBM Bob Playground | *[Isi setelah deploy di IBM Bob]* | Pastikan akses publik / shared link sudah diaktifkan |
-| Google Drive / GitHub | *[Isi setelah upload ke Drive/GitHub]* | Upload file prompt, dokumentasi, dan screenshot |
-
-> **Catatan:** Pastikan setting sharing link sudah diatur ke **"Anyone with the link can view"** sebelum dikumpulkan.
+| GitHub | https://github.com/dhaifanr/cv-information-extractor | Upload file prompt, dokumentasi, dan screenshot |
